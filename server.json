@@ -4,11 +4,20 @@
   "title": "Seoulpin Seoul Booking Concierge",
   "description": "Free (₩0), zero-signup remote MCP server for Seoul itinerary checks & Korean-language booking help.",
   "websiteUrl": "https://seoulpin.com/booking-help/",
+  "icons": [
+    {
+      "src": "https://seoulpin.com/brand-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/fivepeople-art/seoulpin-mcp",
     "source": "github"
   },
-  "version": "1.1.1",
+  "version": "1.1.2",
   "remotes": [
     {
       "type": "streamable-http",
